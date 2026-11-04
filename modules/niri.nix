@@ -43,19 +43,19 @@ in
       NIXOS_OZONE_WL = "1";
     };
 
-    services.displayManager.dms-greeter = {
+    services.displayManager.dux-greeter = {
       enable = true;
       compositor.name = "niri"; # Or "hyprland" or "sway"
     };
 
-    programs.dms-shell = {
+    programs.dux-shell = {
       enable = true;
       systemd = {
         enable = true; # Systemd service for auto-start
         restartIfChanged = true; # Auto-restart dms.service when dms-shell changes
       };
     };
-    programs.dsearch.enable = true;
+    programs.dux-search.enable = true;
     home-manager.users.${config.custom.user} =
       { pkgs, home, ... }:
       {
