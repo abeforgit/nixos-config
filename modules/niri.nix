@@ -56,6 +56,7 @@ in
       };
     };
     programs.dux-search.enable = true;
+    programs.dux-calendar.enable = true;
     home-manager.users.${config.custom.user} =
       { pkgs, home, ... }:
       {
@@ -84,8 +85,13 @@ in
         services.polkit-gnome.enable = true; # polkit
         home.packages = with pkgs; [
           # swaybg # wallpaper
-	  khal
           swappy
+	  wf-recorder
+	  imagemagick
+	  img2pdf
+	  zbar
+	  tesseract
+
         ];
       };
   };
