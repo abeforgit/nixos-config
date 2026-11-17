@@ -285,7 +285,7 @@ in
     galaxy-buds-client
     spotify
     supersonic
-    psysonic
+    # psysonic
     feishin
     ## hypr
     tofi
