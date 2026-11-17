@@ -139,9 +139,9 @@ in
           extraConfig = ''
             lua require('config')
           '';
-          # extraLuaConfig = ''
-          #   vim.opt.runtimepath:append("${treesitter-parsers}")
-          # '';
+          extraLuaConfig = ''
+            vim.opt.runtimepath:append("${pkgs.typescript-language-server}")
+          '';
 
         };
       };
