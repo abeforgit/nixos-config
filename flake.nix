@@ -147,6 +147,7 @@
             inherit (channels.stable) galaxy-buds-client;
             inherit (channels.small) typescript-language-server;
             inherit (channels.tauon-fix) tauon;
+	    # hledger-flow-stable = channels.small.haskellPackages.hledger-flow;
           })
           (self: super: {
             utillinux = super.util-linux;

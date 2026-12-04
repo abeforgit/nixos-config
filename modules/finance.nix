@@ -26,7 +26,8 @@ in
           hledger-fmt
           hledger-ui
           hledger-web
-	  haskellPackages.hledger-flow
+	  # hledger-flow-stable
+	  # haskellPackages.hledger-flow
 
           beancount
           fava
