@@ -53,10 +53,6 @@
       url = "github:abeforgit/tree-sitter/fix/remove-dockerfile-mention";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    psysonic = {
-      url = "github:Psysonic/psysonic";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     emanote.url = "github:srid/emanote";
     tauon-nixpkgs = {
@@ -88,7 +84,6 @@
       tree-sitter,
       tauon-nixpkgs,
       emanote,
-      psysonic,
     }:
     let
       customPackages = callPackage: {
@@ -151,7 +146,6 @@
           })
           (self: super: {
             utillinux = super.util-linux;
-            psysonic = psysonic.packages.x86_64-linux.psysonic;
             # inherit (channels.master) niri;
             nix-autobahn = nix-autobahn.packages.x86_64-linux.nix-autobahn;
             treesitter-cli = tree-sitter.packages.x86_64-linux.cli;
